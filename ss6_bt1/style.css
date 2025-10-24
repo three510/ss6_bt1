@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    margin: 15px;
+}
+nav{
+    background-color: blue;
+    color: white;
+    text-align: center;
+   padding:20px 0px;
+}
+nav h2{
+    padding-bottom: 20px;
+}
+p span{
+    padding-left: 20px;
+}
+section{
+    
+    padding: 15px 0px 30px 0px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    
+}
+section img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+section p{
+    padding-left: 20px;
+}
+
+
+footer{
+    background-color:rgb(242, 242, 242);
+    text-align: center;
+    padding: 15px;
